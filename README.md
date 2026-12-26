@@ -1,115 +1,114 @@
-<div align="center">
+🌙 Swati Swagatika Sahoo | AI Developer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:6a11cb,100:2575fc&height=210&section=header&text=Swati%20Swagatika%20Sahoo&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Swati Swagatika Sahoo"/>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:10002B,50:240046,100:5A189A&height=170&section=header&text=Swati%20Swagatika%20Sahoo&fontSize=34&fontColor=FFFFFF&fontAlignY=48&desc=Building%20Intelligent%20Systems%20%7C%20Turning%20Ideas%20Into%20Impact&descSize=13&descAlignY=72" width="100%"/>"AI/ML Enthusiast" · "Python Developer" · "Problem Solver"
 
-### Building AI systems that turn data into decisions.
+Dream in ideas. Think in algorithms. Build with purpose.
 
-</div>
+""GitHub" (https://img.shields.io/badge/GitHub-10002B?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/swati-0505)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-240046?style=for-the-badge&logo=linkedin&logoColor=white)" (YOUR_LINKEDIN_URL)
+""Profile Views" (https://komarev.com/ghpvc/?username=swati-0505&style=for-the-badge&color=9D4EDD)" (https://github.com/swati-0505)
 
----
+</div>---
 
-## 👩‍💻 About Me
+✦ About Me
 
-**Hi Everyone!** 👋 I’m Swati, My interest lies in solving real-world problems through research-driven AI and machine learning, with a strong focus on **impact, innovation and continuous learning**.
----
+Hey there! I'm Swati, I enjoy exploring the intersection of Artificial Intelligence, Machine Learning, and Software Engineering. My goal is to transform complex problems into practical, scalable applications.
 
-## 🎯 Core Interests
-
-<div align="center">
-
-`Data Science` `Machine Learning` `Deep Learning` `Natural Language Processing`
-
-`Computer Vision` `Large Language Models` `Agentic AI` `AI-powered Applications`
-
-</div>
+- 🎓 B.Tech in Computer Science & Engineering
+- 🧠 Interested in AI, ML, NLP and Generative AI
+- 💻 Building with Python and modern backend technologies
+- 🔬 Exploring LLMs, RAG architectures and AI agents
+- 🚀 Always learning, experimenting and building something new.
 
 ---
 
-## 🛠️ Skills
+⚡ Technology Universe
 
-<div align="center">
+<div align="center">Languages
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,opencv,fastapi,git&perline=6" alt="Python, PyTorch, scikit-learn, OpenCV, FastAPI, Git"/>
+"Python" (https://img.shields.io/badge/Python-10002B?style=for-the-badge&logo=python&logoColor=FFD43B)
+"JavaScript" (https://img.shields.io/badge/JavaScript-240046?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+"SQL" (https://img.shields.io/badge/SQL-3C096C?style=for-the-badge&logo=postgresql&logoColor=white)
 
-<sub>Click a section to expand</sub>
+AI / Machine Learning
 
-</div>
+"Machine Learning" (https://img.shields.io/badge/Machine_Learning-5A189A?style=for-the-badge)
+"Deep Learning" (https://img.shields.io/badge/Deep_Learning-7B2CBF?style=for-the-badge)
+"NLP" (https://img.shields.io/badge/NLP-9D4EDD?style=for-the-badge)
+"LLMs" (https://img.shields.io/badge/LLMs-C77DFF?style=for-the-badge)
+"RAG" (https://img.shields.io/badge/RAG-5A189A?style=for-the-badge)
 
-<details open>
-<summary><b>📊 Data Science</b></summary>
+Development & Tools
 
-- Exploratory Data Analysis (EDA)
-- Feature Engineering
-- Data Cleaning and Preprocessing
-- Statistical Analysis
-- Business Insight Generation
+"FastAPI" (https://img.shields.io/badge/FastAPI-10002B?style=for-the-badge&logo=fastapi)
+"React" (https://img.shields.io/badge/React-240046?style=for-the-badge&logo=react)
+"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-3C096C?style=for-the-badge&logo=postgresql)
+"Docker" (https://img.shields.io/badge/Docker-5A189A?style=for-the-badge&logo=docker)
+"Git" (https://img.shields.io/badge/Git-7B2CBF?style=for-the-badge&logo=git)
+"GitHub" (https://img.shields.io/badge/GitHub-10002B?style=for-the-badge&logo=github)
 
-</details>
+</div>---
 
-<details>
-<summary><b>🤖 Machine Learning</b></summary>
+🚀 Selected Projects
 
-- Classification
-- Clustering
-- Regression
-- Model Evaluation
-- Predictive Modeling
+<table>
+<tr>
+<td width="50%">◈ Smart Event Management System
 
-</details>
+An AI-powered event management platform featuring intelligent event discovery and natural-language queries.
 
-<details>
-<summary><b>🧠 Deep Learning</b></summary>
+Stack: React · FastAPI · PostgreSQL · RAG · LLM · AI Agents
 
-- Neural Networks
-- CNNs
-- Transformers
-- Reinforcement Learning
-- Model Training and Optimization
+</td>
+<td width="50%">◈ Research Paper Assistant
 
-</details>
+An LLM and Retrieval-Augmented Generation based assistant designed to make research paper exploration easier.
 
-<details>
-<summary><b>💬 NLP & LLMs</b></summary>
+Stack: Python · NLP · LLM · RAG
 
-- Text Processing
-- Summarization
-- Transformers
-- RAG-based Systems
-- Prompt Engineering
-- LLM-powered Applications
+</td>
+</tr>
+<tr>
+<td width="50%">◈ AI-Based Carbon-Aware Workload Scheduling
 
-</details>
+An intelligent cloud workload scheduling approach focused on reducing energy consumption through carbon-aware decisions.
 
-<details>
-<summary><b>👁️ Computer Vision</b></summary>
+Focus: AI · Cloud Computing · Sustainability
 
-- OpenCV
-- Image Processing
-- Face Recognition
-- Biometric Analysis
-- Computer Vision Pipelines
+</td>
+<td width="50%">◈ CraftHaven
 
-</details>
+A creative marketplace platform connecting handmade products with potential customers.
 
-<details>
-<summary><b>⚙️ Agentic AI</b></summary>
+Stack: HTML · CSS · JavaScript · PHP
 
-- AI Workflows
-- Tool Use
-- Automation
-- Intelligent Assistants
-- Smart Decision Systems
+</td>
+</tr>
+</table>---
 
-</details>
+📊 GitHub Analytics
+
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=swati-0505&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=10002B&title_color=C77DFF&icon_color=9D4EDD&text_color=E0AAFF" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swati-0505&layout=compact&theme=midnight-purple&hide_border=true&bg_color=10002B&title_color=C77DFF&text_color=E0AAFF" /><img width="75%" src="https://streak-stats.demolab.com?user=swati-0505&theme=midnight-purple&hide_border=true&background=10002B&ring=C77DFF&fire=9D4EDD&currStreakLabel=E0AAFF" /></div>---
+
+🌱 Currently Exploring
+
+- Advanced Machine Learning and Deep Learning
+- Large Language Models and RAG pipelines
+- Agentic AI and intelligent workflows
+- Scalable backend development
+- Data structures and problem solving
 
 ---
 
-## 📫 Contact
+💌 Let's Connect
 
-<div align="center">
+<div align="center">I'm always open to interesting projects, learning opportunities and meaningful collaborations.
 
-**[LinkedIn](https://www.linkedin.com/in/swati-swagatika-sahoo/)** • **[swatiswagatikasahoo32@gmail.com](mailto:swatiswagatikasahoo32@gmail.com)**
+""GitHub" (https://img.shields.io/badge/Explore_My_GitHub-10002B?style=for-the-badge&logo=github)" (https://github.com/swati-0505)
+""LinkedIn" (https://img.shields.io/badge/Connect_on_LinkedIn-5A189A?style=for-the-badge&logo=linkedin)" (YOUR_LINKEDIN_URL)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:6a11cb,100:2575fc&height=100&section=footer" width="100%" alt=""/>
+✨ Building today. Innovating tomorrow.
 
-</div>
+Thanks for visiting my little corner of GitHub! 💜
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:5A189A,100:C77DFF&height=100&section=footer" width="100%"/></div>
